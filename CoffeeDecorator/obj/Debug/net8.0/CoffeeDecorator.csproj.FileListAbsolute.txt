@@ -1,0 +1,15 @@
+C:\ToDoApp\ToDoApp\CoffeeDecorator\bin\Debug\net8.0\CoffeeDecorator.exe
+C:\ToDoApp\ToDoApp\CoffeeDecorator\bin\Debug\net8.0\CoffeeDecorator.deps.json
+C:\ToDoApp\ToDoApp\CoffeeDecorator\bin\Debug\net8.0\CoffeeDecorator.runtimeconfig.json
+C:\ToDoApp\ToDoApp\CoffeeDecorator\bin\Debug\net8.0\CoffeeDecorator.dll
+C:\ToDoApp\ToDoApp\CoffeeDecorator\bin\Debug\net8.0\CoffeeDecorator.pdb
+C:\ToDoApp\ToDoApp\CoffeeDecorator\obj\Debug\net8.0\CoffeeDecorator.GeneratedMSBuildEditorConfig.editorconfig
+C:\ToDoApp\ToDoApp\CoffeeDecorator\obj\Debug\net8.0\CoffeeDecorator.AssemblyInfoInputs.cache
+C:\ToDoApp\ToDoApp\CoffeeDecorator\obj\Debug\net8.0\CoffeeDecorator.AssemblyInfo.cs
+C:\ToDoApp\ToDoApp\CoffeeDecorator\obj\Debug\net8.0\CoffeeDecorator.csproj.CoreCompileInputs.cache
+C:\ToDoApp\ToDoApp\CoffeeDecorator\obj\Debug\net8.0\CoffeeDecorator.sourcelink.json
+C:\ToDoApp\ToDoApp\CoffeeDecorator\obj\Debug\net8.0\CoffeeDecorator.dll
+C:\ToDoApp\ToDoApp\CoffeeDecorator\obj\Debug\net8.0\refint\CoffeeDecorator.dll
+C:\ToDoApp\ToDoApp\CoffeeDecorator\obj\Debug\net8.0\CoffeeDecorator.pdb
+C:\ToDoApp\ToDoApp\CoffeeDecorator\obj\Debug\net8.0\CoffeeDecorator.genruntimeconfig.cache
+C:\ToDoApp\ToDoApp\CoffeeDecorator\obj\Debug\net8.0\ref\CoffeeDecorator.dll
